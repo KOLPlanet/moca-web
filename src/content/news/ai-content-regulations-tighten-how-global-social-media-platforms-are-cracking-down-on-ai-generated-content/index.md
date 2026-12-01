@@ -4,9 +4,9 @@ slug: ai-content-regulations-tighten-how-global-social-media-platforms-are-crack
 sourceUrl: https://www.moca-tech.net/news/ai-content-regulations-tighten-how-global-social-media-platforms-are-cracking-down-on-ai-generated-content.html
 canonicalUrl: https://www.moca-tech.net/news/ai-content-regulations-tighten-how-global-social-media-platforms-are-cracking-down-on-ai-generated-content.html
 title: "AI Content Regulations Tighten: How Global Social Media Platforms Are Cracking Down on AI-Generated Content"
-seoTitle: "Social Media AI Content Rules: Meta, YouTube, TikTok"
+seoTitle: "AI Content Labels on TikTok, Meta, YouTube: Brand Rules"
 summary: "Meta, YouTube and TikTok already ask creators to label realistic AI-generated content, and October 2025 added WhatsApp's AI Providers terms, YouTube likeness detection and an Indian draft rule on AI labels. This explainer sets out what each platform requires, with official sources, and what brands and influencers should do."
-description: "How Meta, YouTube and TikTok label AI-generated content, what changed in October 2025 (WhatsApp, likeness detection, India) and what brands should do."
+description: "Do brands have to label AI content? What TikTok, Meta and YouTube require, what happens to unlabeled posts, and India's October 2025 draft AI-label rule."
 publishedAt: 2025-10-24T04:01+00:00
 updatedAt: 2026-11-04T23:55+08:00
 author:
