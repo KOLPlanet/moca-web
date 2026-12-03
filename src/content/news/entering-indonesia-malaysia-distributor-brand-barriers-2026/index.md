@@ -5,10 +5,10 @@ sourceUrl: https://www.moca-tech.net/news/entering-indonesia-malaysia-distributo
 canonicalUrl: https://www.moca-tech.net/news/entering-indonesia-malaysia-distributor-brand-barriers-2026
 title: "Before You Sign a Distributor: Four Barriers Chinese Brands Face in Indonesia and Malaysia"
 seoTitle: "Before You Sign a Distributor in Indonesia or Malaysia"
-summary: "A distributor can put a Chinese brand on shelves in Indonesia and Malaysia, but four barriers decide whether it stays: the customer, the channel, bargaining power and word of mouth. Small local grocers took 73% of Indonesia's $106.2 billion in grocery sales in 2025, and Alfamart and Indomaret took 98% of convenience store sales, according to a USDA report from October 2026. MOCA Technology heard the same question from exhibitors at Shanghai Fair in Jakarta and Kuala Lumpur in November 2026: what comes after the first meeting?"
+summary: "Chinese brands face four barriers in Indonesia and Malaysia that a distributor contract does not settle: choosing the mainstream local customer, choosing the sales channel, building awareness for bargaining power, and managing early word of mouth. Settle these before you sign. In Indonesia, small local grocers took 73% of grocery sales in 2025 and two chains, Alfamart and Indomaret, took 98% of convenience store sales, according to a USDA report from October 2026. MOCA Technology took part in Shanghai Fair in Jakarta and Kuala Lumpur in November 2026, where exhibitors asked what comes after the first meeting."
 description: "Two chains take 98% of Indonesia's convenience store sales. Settle these five decisions before you sign a distributor there or in Malaysia."
 publishedAt: 2026-12-03T20:00+08:00
-updatedAt: 2026-12-03T20:00+08:00
+updatedAt: 2026-12-03T21:30+08:00
 author:
   name: MOCA Technology
   type: Organization
@@ -110,7 +110,7 @@ scrapedAt: 2026-12-03T20:00+08:00
 sourceHash: native
 ---
 
-A local distributor is usually the quickest way for a Chinese brand into Indonesia or Malaysia. Whether the brand lasts depends on four things the contract does not settle: which customer you sell to, which channel you use, how much bargaining power you hold, and what the first buyers say about you.
+Before you sign a distributor in Indonesia or Malaysia, decide who your local customer is, how sales split between minimarket chains and small shops, how you will prove local demand, who controls pricing and brand accounts, and who answers early buyers. A distributor is usually the quickest way in. It does not make these decisions for you.
 
 MOCA Technology took part in both Southeast Asian stops of Shanghai Fair (上海之帆) in November 2026. Exhibitors met plenty of interested agents there. Then many of them sat down with us and asked the same question: what do we do next?
 
