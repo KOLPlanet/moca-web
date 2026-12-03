@@ -8,7 +8,7 @@ seoTitle: "How to Choose an Influencer Agency in Indonesia (2026)"
 summary: "To choose an influencer marketing agency in Indonesia in 2026, check its written compliance process first (the Etika Pariwara Indonesia ad code, BPOM product rules and platform disclosure settings), then compare creator vetting, cost structure and reporting. Indonesia counted 180 million social media user identities in October 2025 (DataReportal), and BPOM found 26.12% of cosmetics ads non-compliant in 2024. Cosmetics sold in Indonesia also need a halal certificate by 17 October 2026, according to BPOM and BPJPH."
 description: "Compare influencer agencies in Indonesia on compliance, creator vetting, cost and reporting, with 12 questions to ask, red flags and a pilot-first process."
 publishedAt: 2026-10-29T10:00+08:00
-updatedAt: 2026-11-04T23:55+08:00
+updatedAt: 2026-12-03T20:00+08:00
 author:
   name: MOCA Technology
   type: Organization
@@ -175,7 +175,7 @@ Source: [DataReportal, Digital 2026: Indonesia](https://datareportal.com/reports
 
 Brands entering Indonesia can source creators in four ways. The main difference between them is who carries the briefing, vetting, compliance review and payments. Deloitte Digital's Nick Purdon, [quoted by the World Federation of Advertisers in September 2026](https://wfanet.org/knowledge/item/2026/09/17/influencing-the-influencers), described the problem this way: "The challenge isn't creating more content, it's identifying the right creators and the right conversations."
 
-MOCA Technology runs a full-service team and a creator marketplace, [KOLPlanet](https://www.kolplanet.com), so two of the four columns describe models MOCA sells. We wrote the table to point you to the right model even when MOCA does not offer it.
+MOCA Technology runs a full-service team and a creator marketplace, [KOLPlanet](https://www.kolplanet.com), so two of the four columns describe models MOCA sells. We wrote the table to point you to the right model even when MOCA does not offer it. If you are choosing a distributor as well, read [what to settle before you sign one in Indonesia or Malaysia](/news/entering-indonesia-malaysia-distributor-brand-barriers-2026).
 
 | Criterion | Full-service agency | Creator marketplace platform | Talent management or MCN | In-house team |
 | --- | --- | --- | --- | --- |

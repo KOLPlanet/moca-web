@@ -8,7 +8,7 @@ seoTitle: "Shopee, TikTok Shop Fee Cut in Indonesia: Who Qualifies"
 summary: Indonesia’s June 17, 2026 regulation cuts platform commissions 50% for verified local micro and small sellers of domestically made goods, filed via Sapa UMKM, excluding cross-border sellers. TikTok Shop’s May-June 2026 Content and Product Listing Policy updates tie violations to its 200-point Account Health Rating, with milestone enforcement at 150, 100, 50, and account deactivation at 0. TikTok Shop’s Vietnam seller policy log recorded 16 seller-facing and 6 creator-facing policy updates in June 2026 alone, as of the June 24, 2026 snapshot.
 description: "From June 17, 2026, Shopee, TikTok Shop and Lazada must cut fees by at least 50% for verified local small sellers. Cross-border sellers don't qualify."
 publishedAt: 2026-07-02T05:07+00:00
-updatedAt: 2026-11-04T23:55+08:00
+updatedAt: 2026-12-03T20:00+08:00
 author:
   name: MOCA Technology
   type: Organization
@@ -126,7 +126,7 @@ The sellers left standing at the end of this cycle will not be the ones who reac
 
 ## What Should Sellers Do Now?
 
-1.  **Verify Sapa UMKM eligibility before assuming the fee cut applies.** Cross-border status disqualifies a seller regardless of order volume.
+1.  **Verify Sapa UMKM eligibility before assuming the fee cut applies.** Cross-border status disqualifies a seller regardless of order volume. Sellers planning to go through a local distributor instead can start with [what to settle before signing one](/news/entering-indonesia-malaysia-distributor-brand-barriers-2026).
 2.  **Audit content and listing pages against AHR triggers before enforcement escalates.** Check every listing image and video ad claim against the actual product. For the wider set of 2026 TikTok Shop rule changes, see [TikTok Shop’s rule changes](/news/tiktok-shop-rule-change-search-first-content-sea-2026).
 3.  **Track TikTok Shop’s policy calendar weekly, not quarterly.** A quarterly SOP review misses most of what changed in the interim, based on the pace logged through May and June 2026.
 4.  **Treat compliance process as infrastructure, not a checklist item.** The July 1 NFC identity verification requirement is one deadline among many; the process that catches the next one matters more than catching this one.
