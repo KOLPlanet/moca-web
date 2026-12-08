@@ -4,9 +4,9 @@ slug: indonesia-platform-fee-cut-cross-border-sellers-2026
 sourceUrl: https://www.moca-tech.net/news/indonesia-platform-fee-cut-cross-border-sellers-2026.html
 canonicalUrl: https://www.moca-tech.net/news/indonesia-platform-fee-cut-cross-border-sellers-2026.html
 title: "Indonesia’s 50% Platform Fee Cut Excludes Cross-Border Sellers: What Changed in June 2026"
-seoTitle: "Shopee, TikTok Shop Fee Cut in Indonesia: Who Qualifies"
+seoTitle: "Indonesia 50% Fee Cut: Shopee, TikTok Shop, Lazada"
 summary: Indonesia’s June 17, 2026 regulation cuts platform commissions 50% for verified local micro and small sellers of domestically made goods, filed via Sapa UMKM, excluding cross-border sellers. TikTok Shop’s May-June 2026 Content and Product Listing Policy updates tie violations to its 200-point Account Health Rating, with milestone enforcement at 150, 100, 50, and account deactivation at 0. TikTok Shop’s Vietnam seller policy log recorded 16 seller-facing and 6 creator-facing policy updates in June 2026 alone, as of the June 24, 2026 snapshot.
-description: "From June 17, 2026, Shopee, TikTok Shop and Lazada must cut fees by at least 50% for verified local small sellers. Cross-border sellers don't qualify."
+description: "Indonesia's June 17, 2026 rule cuts platform fees 50% or more, but only for verified local small sellers of domestic goods. Cross-border sellers are out."
 publishedAt: 2026-07-02T05:07+00:00
 updatedAt: 2026-12-03T20:00+08:00
 author:

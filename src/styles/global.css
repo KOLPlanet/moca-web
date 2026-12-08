@@ -985,6 +985,27 @@ textarea {
   line-height: 1.7;
 }
 
+.news-start-here {
+  max-width: var(--reading-width);
+  margin-top: 24px;
+}
+
+.news-start-here h2 {
+  margin: 0 0 8px;
+  font-size: 1.15rem;
+}
+
+.news-start-here ul {
+  margin: 0;
+  padding-left: 1.2em;
+  line-height: 1.7;
+}
+
+.news-start-here a {
+  color: var(--moca-green);
+  text-decoration: underline;
+}
+
 .news-archive {
   padding-block: clamp(72px, 8vw, 112px);
 }
