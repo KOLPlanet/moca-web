@@ -4,6 +4,18 @@
   "installCommand": "npm install",
   "redirects": [
     {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "p",
+          "value": "6676"
+        }
+      ],
+      "destination": "/news/tiktok-shop-indonesia-ban-to-13-billion-gmv-comeback",
+      "permanent": true
+    },
+    {
       "source": "/news/bstation-tap-into-indonesia-market-partnering-with-moca-to-conquer-the-anime-gaming-scene%EF%BF%BC.html",
       "destination": "/news/bstation-tap-into-indonesia-market-partnering-with-moca-to-conquer-the-anime-gaming-scene-ef-bf-bc",
       "permanent": true
