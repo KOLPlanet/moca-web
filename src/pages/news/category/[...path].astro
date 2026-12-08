@@ -54,6 +54,22 @@ const {
 } = Astro.props;
 const page = paginateNews(matchingEntries, currentPage);
 const label = getTaxonomyLabel(allEntries, 'categories', slug) || slug;
+// Meta description: the category intro cut at a word boundary (room left for "Page N of M.").
+const intro = categoryIntros[slug];
+const trimAtWord = (text: string, max = 135) => {
+  if (text.length <= max) return text;
+  const cut = text.slice(0, max);
+  const comma = cut.lastIndexOf(',');
+  // Prefer ending at a comma; otherwise drop a dangling function word at the cut.
+  const head =
+    comma > 60
+      ? cut.slice(0, comma)
+      : cut.slice(0, cut.lastIndexOf(' ')).replace(/\s+(a|an|the|to|for|and|or|of|in|on|how|from|with)$/i, '');
+  return `${head.replace(/[,;:]$/, '')}…`;
+};
+const metaDescription = intro
+  ? trimAtWord(intro)
+  : `MOCA articles on ${label}: market analysis and campaign notes for brands in Southeast Asia and India.`;
 ---
 
 <NewsArchive
@@ -66,6 +82,7 @@ const label = getTaxonomyLabel(allEntries, 'categories', slug) || slug;
   totalPages={page.totalPages}
   totalEntries={page.totalEntries}
   basePath={`/news/category/${slug}`}
-  intro={page.currentPage === 1 ? categoryIntros[slug] : undefined}
+  intro={page.currentPage === 1 ? intro : undefined}
+  metaDescription={metaDescription}
   activeFilter={{ kind: 'category', label, slug }}
 />

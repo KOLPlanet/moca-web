@@ -9,10 +9,25 @@ const allEntries = sortNewsEntries(
   await getCollection('news', ({ data }) => !data.draft),
 );
 const page = paginateNews(allEntries, 1);
+// Editor's picks for the first archive page: one recent guide per core topic.
+const featuredSlugs = [
+  'tiktok-shop-rule-change-search-first-content-sea-2026',
+  'indonesia-platform-fee-cut-cross-border-sellers-2026',
+  'how-to-choose-influencer-marketing-agency-indonesia-2026',
+  'ai-content-regulations-tighten-how-global-social-media-platforms-are-cracking-down-on-ai-generated-content',
+  'q1-2026-social-ad-pricing-k-shaped-divergence',
+  'world-cup-2026-second-screen-strategy-sea-india',
+];
+const featured = featuredSlugs.map((slug) => {
+  const entry = allEntries.find((item) => item.data.slug === slug);
+  if (!entry) throw new Error(`Start here article missing or draft: ${slug}`);
+  return entry;
+});
 ---
 
 <NewsArchive
   title="News & Insights"
+  metaTitle="SEA & India Marketing News and Insights"
   eyebrow="MOCA intelligence"
   description="Influencer marketing, creator campaigns, CTV, e-commerce, and platform policy across Southeast Asia and India."
   intro="MOCA News & Insights covers how brands grow across Southeast Asia and India. Articles look at influencer marketing and creator campaigns, connected TV and OTT advertising, e-commerce and content commerce, mobile and gaming growth, and the platform policy changes that decide what works on TikTok, YouTube, Instagram, and marketplaces. Browse by category to find the market, channel, or topic you are planning for."
@@ -22,4 +37,5 @@ const page = paginateNews(allEntries, 1);
   totalPages={page.totalPages}
   totalEntries={page.totalEntries}
   basePath="/news"
+  featured={featured}
 />

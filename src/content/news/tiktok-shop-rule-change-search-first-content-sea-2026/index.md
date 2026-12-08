@@ -4,9 +4,9 @@ slug: tiktok-shop-rule-change-search-first-content-sea-2026
 sourceUrl: https://www.moca-tech.net/news/tiktok-shop-rule-change-search-first-content-sea-2026.html
 canonicalUrl: https://www.moca-tech.net/news/tiktok-shop-rule-change-search-first-content-sea-2026.html
 title: "From Viral Hits to Search-First: TikTok Shop’s Rule Change Is Reshaping Southeast Asia"
-seoTitle: "TikTok Shop SEA Rules 2026: Fake Promos & Age Gates"
+seoTitle: "TikTok Shop Rule Changes in Southeast Asia, April 2026"
 summary: "TikTok Shop rule changes in Southeast Asia, April 2026: the Philippines banned fake promotions, Indonesia's PP Tunas closed about 780,000 underage accounts, and TikTok rewrote its Terms of Use and Sale effective April 1. Search is rising at the same time, with TikTok daily search volume up 40% year-over-year (TikTok Newsroom, March 2026), and MOCA Technology explains why content, search and compliance now decide which brands stay on the platform."
-description: "What TikTok Shop changed in Southeast Asia in April 2026: a Philippine fake-promo ban, about 780,000 underage accounts closed in Indonesia, new terms."
+description: "TikTok Shop banned fake promotions in the Philippines, about 780,000 underage accounts were closed in Indonesia, and new terms hit five SEA markets."
 publishedAt: 2026-04-24T02:13+00:00
 updatedAt: 2026-11-04T23:55+08:00
 author:

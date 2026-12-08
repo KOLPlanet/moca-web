@@ -21,6 +21,9 @@ interface Props {
   totalEntries: number;
   basePath: string;
   intro?: string;
+  metaTitle?: string;
+  metaDescription?: string;
+  featured?: NewsEntry[];
   activeFilter?: {
     kind: 'category' | 'tag';
     label: string;
@@ -39,11 +42,21 @@ const {
   totalEntries,
   basePath,
   intro,
+  metaTitle,
+  metaDescription,
+  featured = [],
   activeFilter,
 } = Astro.props;
 const categories = getTaxonomySummaries(allEntries, 'categories');
+const baseMetaTitle = metaTitle ?? title;
+// Each archive page gets its own <title>; page 2+ would otherwise duplicate page 1.
+const seoTitle =
+  currentPage === 1 ? baseMetaTitle : `${baseMetaTitle}, Page ${currentPage} of ${totalPages}`;
+const baseMetaDescription = metaDescription ?? description;
 const pageDescription =
-  currentPage === 1 ? description : `${description} Page ${currentPage} of ${totalPages}.`;
+  currentPage === 1
+    ? baseMetaDescription
+    : `${baseMetaDescription} Page ${currentPage} of ${totalPages}.`;
 const canonicalUrl = getArchivePageHref(basePath, currentPage);
 const robots =
   activeFilter && totalEntries < THIN_TAXONOMY_MIN ? 'noindex, follow' : undefined;
@@ -71,7 +84,7 @@ const jsonLdHtml = robots
     }).replace(/</g, '\\u003c');
 ---
 
-<BaseLayout title={title} description={pageDescription} canonicalUrl={canonicalUrl} robots={robots}>
+<BaseLayout title={seoTitle} description={pageDescription} canonicalUrl={canonicalUrl} robots={robots}>
   {jsonLdHtml && <script type="application/ld+json" slot="head" is:inline set:html={jsonLdHtml} />}
   <section class="page-hero page-hero--news">
     <div class="container">
@@ -86,6 +99,20 @@ const jsonLdHtml = robots
       <section class="news-intro">
         <div class="container">
           <p>{intro}</p>
+          {
+            featured.length > 0 && (
+              <div class="news-start-here">
+                <h2>Start here</h2>
+                <ul>
+                  {featured.map((entry) => (
+                    <li>
+                      <a href={`/news/${entry.data.slug}`}>{entry.data.title}</a>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            )
+          }
         </div>
       </section>
     )
