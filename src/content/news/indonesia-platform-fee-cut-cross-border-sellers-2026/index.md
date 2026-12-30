@@ -3,12 +3,12 @@ sourceId: "6759"
 slug: indonesia-platform-fee-cut-cross-border-sellers-2026
 sourceUrl: https://www.moca-tech.net/news/indonesia-platform-fee-cut-cross-border-sellers-2026.html
 canonicalUrl: https://www.moca-tech.net/news/indonesia-platform-fee-cut-cross-border-sellers-2026.html
-title: "Indonesia’s 50% Platform Fee Cut Excludes Cross-Border Sellers: What Changed in June 2026"
-seoTitle: "Indonesia 50% Fee Cut: Shopee, TikTok Shop, Lazada"
-summary: Indonesia’s June 17, 2026 regulation cuts platform commissions 50% for verified local micro and small sellers of domestically made goods, filed via Sapa UMKM, excluding cross-border sellers. TikTok Shop’s May-June 2026 Content and Product Listing Policy updates tie violations to its 200-point Account Health Rating, with milestone enforcement at 150, 100, 50, and account deactivation at 0. TikTok Shop’s Vietnam seller policy log recorded 16 seller-facing and 6 creator-facing policy updates in June 2026 alone, as of the June 24, 2026 snapshot.
-description: "Indonesia's June 17, 2026 rule cuts platform fees 50% or more, but only for verified local small sellers of domestic goods. Cross-border sellers are out."
+title: "Indonesia's 50% Marketplace Fee Cut: Who Qualifies, and What Shopee, TikTok Shop and Lazada Charge"
+seoTitle: "Shopee, TikTok Shop Indonesia Fees: Who Gets 50% Off"
+summary: "Indonesia's 50% marketplace fee discount is for verified micro and small businesses that sell only domestic products, so cross-border sellers and foreign-owned companies should budget for full commission. The regulation took effect on June 17, 2026, and Shopee has offered the discount since November 13. Shopee's administration fee runs from 2.50% to 11.70%. TikTok Shop and Tokopedia changed three seller fees on December 22."
+description: "Indonesia's 50% fee cut is only for verified small sellers of local goods. See who qualifies and what Shopee, TikTok Shop and Lazada charge."
 publishedAt: 2026-07-02T05:07+00:00
-updatedAt: 2026-12-03T20:00+08:00
+updatedAt: 2026-12-30T20:00+08:00
 author:
   name: MOCA Technology
   type: Organization
@@ -37,139 +37,175 @@ tags:
 cover:
   src: ./assets/cover.png
   originalUrl: https://www.moca-tech.net/wp-content/uploads/2026/07/%E5%AE%98%E7%B6%B2_0629.png
-  alt: "Indonesia’s 50% Platform Fee Cut Excludes Cross-Border Sellers: What Changed in June 2026"
+  alt: "MOCA cover on Indonesia's 50% platform fee cut and what it means for cross-border sellers"
   width: 1925
   height: 817
 keyTakeaways:
-  - "Confirm Sapa UMKM eligibility: cross-border status disqualifies a seller regardless of order volume."
-  - Audit content and listing pages against Account Health Rating triggers before enforcement escalates.
-  - Track TikTok Shop’s policy log weekly, not quarterly; the pace logged through May-June 2026 outstrips most SOP cycles.
-  - Complete NFC identity verification before July 1, 2026 if onboarding as a new seller.
+  - "Plan margins on the full commission if you ship from abroad or own a foreign-owned company in Indonesia."
+  - "Check your category rate in Seller Center, because TikTok Shop and Tokopedia changed three fees on December 22, 2026."
+  - "Do not count on a distributor's discount if its store sells imported goods."
+  - "Add order fees, payment fees and optional programs before you set a price."
 faq:
-  - question: "What is Indonesia’s Sapa UMKM platform fee program?"
-    answer: "Sapa UMKM is the Indonesian government portal through which verified local micro and small enterprises selling domestically made goods apply for a 50% cut to platform commissions on Shopee, TikTok Shop, and Lazada, under a regulation effective June 17, 2026."
-  - question: "Do cross-border sellers qualify for Indonesia’s 50% fee cut?"
-    answer: "No. Platforms can reject or stop the discount if a seller lists imported or non-domestic products, according to Tech in Asia’s June 22, 2026 report."
-  - question: "How should sellers respond to Indonesia’s fee cut and TikTok Shop’s policy cadence?"
-    answer: "Verify Sapa UMKM eligibility before assuming the fee cut applies, because cross-border status disqualifies a seller regardless of order volume. Then track TikTok Shop’s policy calendar weekly rather than quarterly, and treat compliance process as infrastructure, not a checklist item."
-  - question: "How many TikTok Shop seller policies changed in June 2026?"
-    answer: "TikTok Shop’s Vietnam seller policy log recorded 16 seller-facing and 6 creator-facing policy updates in June 2026, as of the June 24, 2026 snapshot, including changes to payment settlement timing, dispatch-rate calculation, and brand circumvention rules."
-  - question: "When does TikTok Shop’s NFC identity verification take effect?"
-    answer: "Starting July 1, 2026, new sellers must complete NFC identity verification before onboarding."
+  - question: "Who qualifies for the 50% marketplace fee discount in Indonesia?"
+    answer: "Verified micro and small businesses whose stores sell only domestically made products. The regulation, PermenUMKM 3/2026, requires platforms to cut their service fee by at least 50% for these sellers. They apply through the SAPA UMKM app. Ready-to-eat processed food and domestic electronics made by large manufacturers are excluded."
+  - question: "Do cross-border sellers qualify for Indonesia's 50% fee cut?"
+    answer: "In practice, no. The regulation does not name cross-border sellers, but the discount is for stores that sell only Indonesian-made products and are verified through SAPA UMKM. A platform may refuse or stop the discount when a seller lists goods made outside Indonesia."
+  - question: "When did the Indonesian marketplace fee discount start?"
+    answer: "The regulation took effect on June 17, 2026, but sellers could not use the discount then. The Ministry of MSMEs announced a start date of October 25, 2026, and Shopee says it has offered the discount since November 13, 2026. We found no public start notice from TikTok Shop, Tokopedia or Lazada."
+  - question: "How much commission do Shopee and TikTok Shop charge in Indonesia?"
+    answer: "Shopee lists an administration fee of 2.50% to 10.00% for non-Mall sellers and 2.50% to 11.70% for Mall sellers, by category. TikTok Shop and Tokopedia's table effective May 18, 2026 showed a platform commission of 2.5% to 10.2% for non-Mall and 2.5% to 12.2% for Mall sellers, plus a dynamic commission of 3% to 8%. Those fees changed again on December 22."
+  - question: "What changed in TikTok Shop and Tokopedia fees on December 22, 2026?"
+    answer: "Three items were adjusted: the dynamic commission, the platform commission and the platform commission discount, according to the seller notice quoted by Indonesian seller-education sites. The new rates by category are shown in Seller Center. We found no public table with the new rates, so check your own store before you set prices."
 citations:
-  - name: Indonesia orders Shopee, TikTok Shop, Lazada to cut fees
+  - name: "Peraturan Menteri UMKM Nomor 3 Tahun 2026"
+    url: https://jdih.umkm.go.id/uploads/dokumen/1782093775_2026pmumkm003.pdf
+    publisher: "Ministry of MSMEs, Republic of Indonesia"
+    publishedAt: 2026-06-17
+  - name: "Pemberlakuan Insentif Biaya Administrasi untuk Penjual UMK"
+    url: https://seller.shopee.co.id/edu/article/28672
+    publisher: "Shopee Indonesia Seller Education Hub"
+    publishedAt: 2026-10-28
+  - name: "Ringkasan Jenis Biaya untuk Berjualan di Shopee"
+    url: https://seller.shopee.co.id/edu/article/3489
+    publisher: "Shopee Indonesia Seller Education Hub"
+    publishedAt: 2026-12-01
+  - name: "Platform Commission Fee"
+    url: https://seller-id.tokopedia.com/university/essay?knowledge_id=5411650459305729&lang=en
+    publisher: "Tokopedia and TikTok Shop Seller Academy"
+    publishedAt: 2026-11-04
+  - name: "Account Health Rating (Indonesia)"
+    url: https://seller-id.tokopedia.com/university/essay?knowledge_id=8199624385775361
+    publisher: "Tokopedia and TikTok Shop Seller Academy"
+    publishedAt: 2026-12-20
+  - name: "UMKM dapat potongan biaya marketplace 50 persen mulai 25 Oktober"
+    url: https://www.antaranews.com/berita/5792173/umkm-dapat-potongan-biaya-marketplace-50-persen-mulai-25-oktober
+    publisher: "ANTARA"
+    publishedAt: 2026-10-16
+  - name: "Biaya admin Lazada"
+    url: https://desty.mekari.com/blog/biaya-admin-lazada
+    publisher: "Mekari Desty"
+    publishedAt: 2026-11-16
+  - name: "Tokopedia and TikTok Shop Seller Fees Changed on 22 December 2026"
+    url: https://sorotnamedia.com/blog/tokopedia-tiktok-shop-seller-fee-change-december-2026/
+    publisher: "Sorotna Media"
+    publishedAt: 2026-12-25
+  - name: "Kewajiban pelaporan LKPM bagi PT PMA di Indonesia"
+    url: https://www.ksplaw.co.id/m/Publication/KSP-Legal-Alert/kewajiban-pelaporan-lkpm-bagi-pt-pma-di-indonesia.html
+    publisher: "KSP Law"
+    publishedAt: 2026-12-19
+  - name: "Indonesia orders Shopee, TikTok Shop, Lazada to cut fees"
     url: https://www.techinasia.com/news/indonesia-orders-shopee-tiktok-shop-lazada-to-cut-fees
-    publisher: Tech in Asia
-  - name: Latest Policy Updates
-    url: https://seller-vn.tiktok.com/university/essay?knowledge_id=8831988245645057&lang=en
-    publisher: TikTok Shop Seller University (Vietnam)
-  - name: Account Health Rating
-    url: https://seller-vn.tiktok.com/university/essay?knowledge_id=8055182777779984&lang=en
-    publisher: TikTok Shop Seller University (Vietnam)
+    publisher: "Tech in Asia"
+    publishedAt: 2026-06-22
 language: en-US
 draft: false
 scrapedAt: 2026-07-20T11:35:12.283Z
 sourceHash: e49a5d84e9dace6c94b48264ff44bb036530686a7517fe7614febfb87cbeb118
 ---
 
-On June 22, 2026, [Tech in Asia’s top headline](https://www.techinasia.com/news/indonesia-orders-shopee-tiktok-shop-lazada-to-cut-fees) stopped Southeast Asia’s cross-border sellers cold: Indonesia now requires Shopee, TikTok Shop, and Lazada to cut their platform service fees by at least 50%. The regulation had already taken effect five days earlier, on June 17. Read past the headline, and the story reverses.
+Indonesia's 50% marketplace fee discount goes to verified micro and small businesses that sell only Indonesian-made products. Cross-border sellers and foreign-owned companies should budget for the full commission. On Shopee that is [2.50% to 11.70%](https://seller.shopee.co.id/edu/article/3489), depending on category and store type.
 
-MOCA Technology’s Jakarta team has been tracking Indonesia TikTok Shop compliance changes since the rule landed. This is what it actually means for cross-border sellers, and for TikTok Shop compliance more broadly.
+The rule was announced in June 2026 and the discount reached sellers months later. TikTok Shop and Tokopedia then changed three of their seller fees on December 22. This guide sets out who gets the discount, what each platform charges, and what a foreign brand should settle before it opens a store.
 
-## What Is Indonesia’s New Platform Fee Rule?
+## Who gets the 50% fee discount in Indonesia?
 
-The rule applies only to verified micro and small enterprises registered in Indonesia, selling goods made domestically. Every qualifying order gets its platform commission cut by at least 50%. Sellers apply through Sapa UMKM, a portal run by Indonesia’s Ministry of Micro, Small, and Medium Enterprises (MSME), to get verified. Platforms can reject or stop the discount if a seller lists imported or non-domestic products, according to Tech in Asia’s June 22 report, which cites Indonesian outlet Bisnis. The regulation itself took effect June 17, 2026.
+Micro and small businesses get it when their store sells only domestic products and they have been verified. [Ministry of MSMEs Regulation 3 of 2026](https://jdih.umkm.go.id/uploads/dokumen/1782093775_2026pmumkm003.pdf) requires marketplaces to cut the service fee by at least 50% on each transaction for these sellers. "Service fee" covers the administration fee, commission or basic application fee, whatever name the platform uses.
 
-For cross-border sellers reading the headline as a win, the practical response is narrower than it looks: either build a localized supply chain that qualifies for Sapa UMKM, or make the brand strong enough that customers pay a premium for a product that’s explicitly cross-border.
+A micro business has annual sales of up to Rp2 billion, and a small business up to Rp15 billion, [according to ANTARA](https://www.antaranews.com/berita/5792173/umkm-dapat-potongan-biaya-marketplace-50-persen-mulai-25-oktober). Sellers apply through SAPA UMKM, the ministry's app.
 
-> **Key finding:** Indonesia’s June 17, 2026 rule halves platform fees only for verified local micro and small sellers of domestic goods, via Sapa UMKM.
-
-## What Changed in TikTok Shop’s Content and Listing Policies?
-
-Two policy updates landed within two weeks of each other. TikTok Shop revised its Content Policy on May 22, prohibiting exaggerated performance claims, fake discounts, filter-altered “before and after” shots, and false scarcity messaging. On June 2, the Product Listing Policy took effect platform-wide: listing images and videos must match what the product actually is, and a mismatch between a listing photo and a video ad’s claims now counts as a violation on its own.
-
-Both policies feed into the [Account Health Rating (AHR)](https://seller-vn.tiktok.com/university/essay?knowledge_id=8055182777779984&lang=en), TikTok Shop’s compliance score. Every seller starts at 200 points. Completed orders add points back; policy violations subtract them. Additional enforcement kicks in at four thresholds, 150, 100, 50, and 0, and a score of zero deactivates the account.
-
-> **Key finding:** TikTok Shop’s Account Health Rating starts sellers at 200 points, with enforcement escalating at 150, 100, 50, and 0.
-
-| AHR trigger | Policy | Consequence |
+| Seller type | Gets the 50% discount? | Why |
 | --- | --- | --- |
-| Exaggerated claims, fake discounts, filter-altered visuals, false scarcity | Content Policy (May 22, 2026) | Points deducted |
-| Listing images/video mismatched with actual product or video-ad claims | Product Listing Policy (June 2, 2026) | Listing removed; points deducted |
-| Score falls to 150 / 100 / 50 | Account Health Rating milestones | Escalating enforcement actions |
-| Score falls to 0 | Account Health Rating | Account deactivated |
+| Indonesian micro or small business selling only local products, outside the excluded categories below | Yes, once verified, where the platform has opened the scheme | Meets the conditions of Regulation 3/2026 |
+| Indonesian micro or small business that also lists imported goods | No | The platform may refuse or stop the discount |
+| Seller of ready-to-eat processed food, or of domestic electronics made by large manufacturers | No | Excluded by the regulation |
+| Foreign-owned company (PT PMA) | No, in our reading | Classed as a large business under investment rules, [says KSP Law](https://www.ksplaw.co.id/m/Publication/KSP-Legal-Alert/kewajiban-pelaporan-lkpm-bagi-pt-pma-di-indonesia.html) |
+| Cross-border seller shipping from abroad | No, in our reading | Needs SAPA UMKM verification and a store that sells only Indonesian-made products |
 
-Source: [TikTok Shop Seller University (Vietnam), Account Health Rating policy page](https://seller-vn.tiktok.com/university/essay?knowledge_id=8055182777779984&lang=en).
+*Source: [Regulation 3/2026](https://jdih.umkm.go.id/uploads/dokumen/1782093775_2026pmumkm003.pdf). The last two rows are MOCA Technology's reading, because the text does not name these sellers. This table is not legal advice.*
 
-## How Fast Is TikTok Shop’s Policy Cadence?
+> **Key finding:** Under [Indonesia's Regulation 3/2026](https://jdih.umkm.go.id/uploads/dokumen/1782093775_2026pmumkm003.pdf), marketplaces must cut service fees by at least 50% for verified micro and small businesses that sell only domestic products. Sellers of imported goods can be refused. A foreign brand entering Indonesia should plan its margins on the full commission.
 
-MOCA counted 16 seller-facing policy updates and 6 creator-facing ones logged for Vietnam in June 2026 alone, per [TikTok Shop Seller University’s policy update log](https://seller-vn.tiktok.com/university/essay?knowledge_id=8831988245645057&lang=en) as of the June 24, 2026 snapshot. A sample:
+## When did the discount start?
 
-1.  May 28 — Brand Circumvention policy expanded to cover text-based circumvention, not just visual or audio workarounds
-2.  June 9 — Payment Settlement Period adjusted
-3.  June 15 — Late Dispatch Rate calculation updated
-4.  July 1 — New sellers must complete NFC identity verification before onboarding
+It started in stages, and the June date that made headlines was only the legal one. [Tech in Asia reported the order](https://www.techinasia.com/news/indonesia-orders-shopee-tiktok-shop-lazada-to-cut-fees) on June 22, 2026. Sellers waited until the fourth quarter to use it.
 
-Most seller teams still update their SOPs quarterly. This log updates most weeks. That gap means sellers are structurally a step behind, not occasionally behind.
+| Date (2026) | What happened | Source |
+| --- | --- | --- |
+| June 17 | Regulation 3/2026 takes effect | [Ministry of MSMEs](https://jdih.umkm.go.id/uploads/dokumen/1782093775_2026pmumkm003.pdf) |
+| October 25 | Start date announced by the ministry | [ANTARA](https://www.antaranews.com/berita/5792173/umkm-dapat-potongan-biaya-marketplace-50-persen-mulai-25-oktober) |
+| November 13 | Shopee opens applications and offers 50% off its administration fee | [Shopee](https://seller.shopee.co.id/edu/article/28672) |
 
-> **Key finding:** TikTok Shop’s Vietnam seller policy log recorded 16 seller-facing and 6 creator-facing policy updates in June 2026 alone (as of June 24, 2026), against a quarterly SOP cycle most seller teams still run on.
+On Shopee, a seller [applies in SAPA UMKM](https://seller.shopee.co.id/edu/article/28672) and then confirms domestic production on a Shopee form within three days. Verification can take up to 10 days. We found no public start notice from TikTok Shop, Tokopedia or Lazada, so ask the platform before you count on the discount there.
 
-## Why Is Southeast Asia’s Platform Policy Tightening Now?
+## What do Shopee, TikTok Shop and Lazada charge sellers in Indonesia?
 
-MOCA Technology, which has operated in Southeast Asia since 2012, reads these three developments, Indonesia’s fee cut, TikTok Shop’s dual Content and Product Listing Policy update, and its near-weekly policy cadence, as one pattern rather than three unrelated events: platforms are filtering sellers.
+Each platform charges by category, and Mall stores can pay more than ordinary ones. The rates below have different start dates, so read the date with the number. We checked them on December 30, 2026.
 
-Platform growth and platform compliance pull in different directions. Governments want local businesses to survive and local jobs to stay local. Those two pressures collide, and the collision is what produces policy churn, not a single bad actor or a single regulator’s whim. Sellers who treat each announcement as a one-off miss that the announcements are the output of a standing negotiation between platforms and governments, not the input.
+| Platform | Main fee, non-Mall | Main fee, Mall | Also check |
+| --- | --- | --- | --- |
+| Shopee | 2.50% to 10.00% | 2.50% to 11.70% | Rp1,250 per completed order; 1.8% payment fee for Mall stores |
+| TikTok Shop and Tokopedia (May 18 to December 21, 2026; now replaced) | 2.5% to 10.2% | 2.5% to 12.2% | Dynamic commission of 3% to 8% on top; check Seller Center for current rates |
+| Lazada (as reported by Mekari) | 0.68% to 8.18% from December 7 | 2.50% to 11.70% from January 1, 2027 | 1.82% transaction fee |
 
-The sellers left standing at the end of this cycle will not be the ones who reacted fastest to each individual change. They’ll be the ones whose compliance process didn’t need to react at all, because it was already built for this pace. This is the same pattern MOCA Technology has tracked in Indonesia’s [TikTok Shop market since its 2023 ban and subsequent comeback to $13.1 billion GMV](/news/tiktok-shop-indonesia-ban-to-13-billion-gmv-comeback): platform rules tighten, loosen, and tighten again, and the sellers who survive each cycle are rarely the fastest movers.
+*Sources: [Shopee fee summary](https://seller.shopee.co.id/edu/article/3489), dated December 1, 2026; [Tokopedia and TikTok Shop fee page and rate table](https://seller-id.tokopedia.com/university/essay?knowledge_id=5411650459305729&lang=en); [Mekari Desty on Lazada](https://desty.mekari.com/blog/biaya-admin-lazada), because we could not open Lazada's own page.*
 
-> **Key finding:** MOCA Technology reads Indonesia’s fee cut and TikTok Shop’s policy cadence as platforms filtering sellers by compliance consistency, not reaction speed.
+Optional programs cost extra. Free-shipping and promotion programs carry their own fees, and joining one can add more to the bill than the category rate suggests.
 
-## What Should Sellers Do Now?
+The TikTok Shop and Tokopedia row shows the last public table, and it is out of date. The [December 22 change](https://sorotnamedia.com/blog/tokopedia-tiktok-shop-seller-fee-change-december-2026/) covered the dynamic commission, the platform commission and the commission discount. The new rates appear in Seller Center, and we found no public table.
 
-1.  **Verify Sapa UMKM eligibility before assuming the fee cut applies.** Cross-border status disqualifies a seller regardless of order volume. Sellers planning to go through a local distributor instead can start with [what to settle before signing one](/news/entering-indonesia-malaysia-distributor-brand-barriers-2026).
-2.  **Audit content and listing pages against AHR triggers before enforcement escalates.** Check every listing image and video ad claim against the actual product. For the wider set of 2026 TikTok Shop rule changes, see [TikTok Shop’s rule changes](/news/tiktok-shop-rule-change-search-first-content-sea-2026).
-3.  **Track TikTok Shop’s policy calendar weekly, not quarterly.** A quarterly SOP review misses most of what changed in the interim, based on the pace logged through May and June 2026.
-4.  **Treat compliance process as infrastructure, not a checklist item.** The July 1 NFC identity verification requirement is one deadline among many; the process that catches the next one matters more than catching this one.
+> **Key finding:** [Shopee's December 2026 fee summary](https://seller.shopee.co.id/edu/article/3489) lists an administration fee of 2.50% to 10.00% for non-Mall sellers and 2.50% to 11.70% for Mall sellers in Indonesia. TikTok Shop and Tokopedia charge a platform commission plus a dynamic commission, and both changed on December 22, 2026.
+
+## What else can cost a seller on TikTok Shop Indonesia?
+
+Policy violations can. The [Account Health Rating for Indonesia](https://seller-id.tokopedia.com/university/essay?knowledge_id=8199624385775361) starts every new seller at 200 points, takes points away for violations, and applies penalties at 150, 100, 50 and 0. Misleading listings and exaggerated claims in creator videos are the kind of problem a brand can catch before a post goes live.
+
+For the wider rule changes across the region, see [TikTok Shop's April 2026 rule changes in Southeast Asia](/news/tiktok-shop-rule-change-search-first-content-sea-2026).
+
+## What should a foreign brand do before opening a store?
+
+1. **Decide who the seller is.** The choice between your own Indonesian company and a local distributor sets the fees, the paperwork and who holds the customer. Start with [what to settle before you sign a distributor](/news/entering-indonesia-malaysia-distributor-brand-barriers-2026).
+2. **Price on the full commission.** Use the current rate for your own category in Seller Center, then add the order fee, payment fee and any program you join.
+3. **Ask your distributor about the discount.** If its store sells imported goods, it should not expect the 50% cut. If your product is made in Indonesia and the store qualifies, agree in writing who keeps the discount.
+4. **Leave room for creators.** Commission, shipping programs and creator fees come out of the same margin. Our guide to [choosing an influencer agency in Indonesia](/news/how-to-choose-influencer-marketing-agency-indonesia-2026) explains what to ask about cost.
+5. **Recheck the rates each quarter.** Regulation 3/2026 also asks platforms to give [90 days' notice](https://jdih.umkm.go.id/uploads/dokumen/1782093775_2026pmumkm003.pdf) of fee changes to partner sellers, so watch the seller notices.
+
+> **Key finding:** MOCA Technology advises foreign brands in Indonesia to choose the seller of record first, price on the full marketplace commission, and check the category rate in Seller Center before launch. The [size of the TikTok Shop market](/news/tiktok-shop-indonesia-ban-to-13-billion-gmv-comeback) makes the entry worth planning with care.
 
 ## Entity Definitions
 
-**MSME**
+**UMKM, or MSME**
+Micro, small and medium enterprises. Only micro and small businesses qualify for the fee discount.
 
-Micro, Small, and Medium Enterprises, the Indonesian government’s category for small local businesses.
+**SAPA UMKM**
+The Indonesian Ministry of MSMEs' app, where a business applies for the marketplace fee discount.
 
-**Sapa UMKM**
+**PT PMA**
+A limited liability company in Indonesia with foreign shareholders.
 
-Indonesia’s government portal for MSME verification and support programs, including the platform fee discount described above.
-
-**AHR (Account Health Rating)**
-
-TikTok Shop’s 0-1,000 point seller compliance score, starting at 200 points, with enforcement escalating at 150, 100, 50, and 0.
-
-**Brand Circumvention**
-
-A TikTok Shop policy category covering attempts to bypass platform rules, expanded in May 2026 to include text-based circumvention.
+**Account Health Rating**
+TikTok Shop's compliance score for sellers. New sellers in Indonesia start at 200 points.
 
 ## Frequently Asked Questions
 
-### What is Indonesia’s Sapa UMKM platform fee program?
+### Who qualifies for the 50% marketplace fee discount in Indonesia?
 
-Sapa UMKM is the Indonesian government portal through which verified local micro and small enterprises selling domestically made goods apply for a 50% cut to platform commissions on Shopee, TikTok Shop, and Lazada, under a regulation effective June 17, 2026.
+Verified micro and small businesses whose stores sell only domestically made products. The regulation, PermenUMKM 3/2026, requires platforms to cut their service fee by at least 50% for these sellers. They apply through the SAPA UMKM app. Ready-to-eat processed food and domestic electronics made by large manufacturers are excluded.
 
-### Do cross-border sellers qualify for Indonesia’s 50% fee cut?
+### Do cross-border sellers qualify for Indonesia's 50% fee cut?
 
-No. Platforms can reject or stop the discount if a seller lists imported or non-domestic products, according to Tech in Asia’s June 22, 2026 report.
+In practice, no. The regulation does not name cross-border sellers, but the discount is for stores that sell only Indonesian-made products and are verified through SAPA UMKM. A platform may refuse or stop the discount when a seller lists goods made outside Indonesia.
 
-### How should sellers respond to Indonesia’s fee cut and TikTok Shop’s policy cadence?
+### When did the Indonesian marketplace fee discount start?
 
-Verify Sapa UMKM eligibility before assuming the fee cut applies, because cross-border status disqualifies a seller regardless of order volume. Then track TikTok Shop’s policy calendar weekly rather than quarterly, and treat compliance process as infrastructure, not a checklist item.
+The regulation took effect on June 17, 2026, but sellers could not use the discount then. The Ministry of MSMEs announced a start date of October 25, 2026, and Shopee says it has offered the discount since November 13, 2026. We found no public start notice from TikTok Shop, Tokopedia or Lazada.
 
-### How many TikTok Shop seller policies changed in June 2026?
+### How much commission do Shopee and TikTok Shop charge in Indonesia?
 
-TikTok Shop’s Vietnam seller policy log recorded 16 seller-facing and 6 creator-facing policy updates in June 2026, as of the June 24, 2026 snapshot, including changes to payment settlement timing, dispatch-rate calculation, and brand circumvention rules.
+Shopee lists an administration fee of 2.50% to 10.00% for non-Mall sellers and 2.50% to 11.70% for Mall sellers, by category. TikTok Shop and Tokopedia's table effective May 18, 2026 showed a platform commission of 2.5% to 10.2% for non-Mall and 2.5% to 12.2% for Mall sellers, plus a dynamic commission of 3% to 8%. Those fees changed again on December 22.
 
-### When does TikTok Shop’s NFC identity verification take effect?
+### What changed in TikTok Shop and Tokopedia fees on December 22, 2026?
 
-Starting July 1, 2026, new sellers must complete NFC identity verification before onboarding.
+Three items were adjusted: the dynamic commission, the platform commission and the platform commission discount, according to the seller notice quoted by Indonesian seller-education sites. The new rates by category are shown in Seller Center. We found no public table with the new rates, so check your own store before you set prices.
 
 ## About MOCA Technology
 
