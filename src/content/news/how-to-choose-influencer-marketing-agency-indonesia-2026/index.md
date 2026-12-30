@@ -3,12 +3,12 @@ sourceId: how-to-choose-influencer-marketing-agency-indonesia-2026
 slug: how-to-choose-influencer-marketing-agency-indonesia-2026
 sourceUrl: https://www.moca-tech.net/news/how-to-choose-influencer-marketing-agency-indonesia-2026
 canonicalUrl: https://www.moca-tech.net/news/how-to-choose-influencer-marketing-agency-indonesia-2026
-title: "How to Choose an Influencer Marketing Agency in Indonesia: A 2026 Checklist"
-seoTitle: "How to Choose an Influencer Agency in Indonesia (2026)"
-summary: "To choose an influencer marketing agency in Indonesia in 2026, check its written compliance process first (the Etika Pariwara Indonesia ad code, BPOM product rules and platform disclosure settings), then compare creator vetting, cost structure and reporting. Indonesia counted 180 million social media user identities in October 2025 (DataReportal), and BPOM found 26.12% of cosmetics ads non-compliant in 2024. Cosmetics sold in Indonesia also need a halal certificate by 17 October 2026, according to BPOM and BPJPH."
-description: "Compare influencer agencies in Indonesia on compliance, creator vetting, cost and reporting, with 12 questions to ask, red flags and a pilot-first process."
+title: "How to Choose an Influencer Marketing Agency in Indonesia: A 2027 Checklist"
+seoTitle: "How to Choose an Influencer Agency in Indonesia (2027)"
+summary: "To choose an influencer marketing agency in Indonesia for 2027, check its written compliance process first (the Etika Pariwara Indonesia ad code, BPOM product rules and platform disclosure settings), then compare creator vetting, cost structure and reporting. Indonesia counted 180 million social media user identities in October 2025 (DataReportal), and BPOM found 26.12% of cosmetics ads non-compliant in 2024. The halal deadline for cosmetics has moved to 17 October 2028, according to BPJPH."
+description: "Compare influencer agencies in Indonesia on compliance, creator vetting, cost and reporting, with 12 questions to ask, red flags and a creator pilot plan."
 publishedAt: 2026-10-29T10:00+08:00
-updatedAt: 2026-12-03T20:00+08:00
+updatedAt: 2026-12-30T20:00+08:00
 author:
   name: MOCA Technology
   type: Organization
@@ -56,7 +56,7 @@ faq:
   - question: "Do influencers in Indonesia have to disclose sponsored posts?"
     answer: "Yes. Etika Pariwara Indonesia requires advertorials and native ads to state that they are ads, and its explanatory notes give #sponsor as an example. Platforms add their own tools: the TikTok commercial content disclosure toggle, the YouTube paid promotion setting and the Instagram paid partnership label. WFA guidance warns that platform tools alone may not be sufficient."
   - question: "Can influencers promote cosmetics or medicines in Indonesia?"
-    answer: "Cosmetics, yes, within limits. Under BPOM Regulation 18/2024, only products with a BPOM notification may be promoted, content must match the notification, and health professionals may not endorse them. Cosmetics also need a halal certificate by 17 October 2026. For medicines, BPOM Regulation 7/2026 bars individuals and influencers from promoting them except as actors in an ad."
+    answer: "Cosmetics, yes, within limits. Under BPOM Regulation 18/2024, only products with a BPOM notification may be promoted, content must match the notification, and health professionals may not endorse them. The halal certificate deadline for cosmetics is now 17 October 2028. For medicines, BPOM Regulation 7/2026 bars individuals and influencers from promoting them except as actors in an ad."
   - question: "Who is liable if an influencer breaks advertising rules in Indonesia?"
     answer: "Liability can reach beyond the creator. Indonesia's Consumer Protection Law, UU 8/1999, sets penalties of up to five years in prison or a Rp2 billion fine for misleading ads. The WFA's 2025 guidance says brands can be held at least jointly responsible for an influencer's failure to comply, and agencies may be liable too. Put takedown and liability terms in the contract."
 citations:
@@ -90,12 +90,15 @@ citations:
   - name: "Peraturan BPOM Nomor 1 Tahun 2022 tentang Pengawasan Klaim pada Label dan Iklan Pangan Olahan"
     url: https://jdih.pom.go.id/download/rule/1341/1/2022/Peraturan%20Badan%20Pengawas%20Obat%20dan%20Makanan%20Nomor%201%20Tahun%202022%20tentang%20Pengawasan%20Klaim%20pada%20Label%20dan%20Iklan%20Pangan%20Olahan
     publisher: BPOM
-  - name: "Kewajiban halal kosmetik Oktober 2026: regulasi BPJPH dan BPOM semakin terintegrasi"
-    url: https://pmpuotskk.pom.go.id/berita/kewajiban-halal-kosmetik-oktober-2026-regulasi-bpjph-dan-bpom-semakin-terintegrasi
-    publisher: BPOM
-  - name: "BPJPH: produk kosmetik wajib bersertifikat halal pada Oktober 2026"
-    url: https://bpjph.halal.go.id/read/bpjph-produk-kosmetik-wajib-bersertifikat-halal-pada-oktober-2026
+  - name: "Penyesuaian penahapan kewajiban sertifikasi halal dalam PP 40 Tahun 2026"
+    url: https://bpjph.halal.go.id/read/penyesuaian-penahapan-kewajiban-sertifikasi-halal-diatur-dalam-pp-40-tahun-2026-begini-rinciannya
     publisher: BPJPH
+  - name: "Pemerintah sesuaikan masa penahapan kewajiban bersertifikat halal"
+    url: https://www.ekon.go.id/publikasi/detail/7161/pemerintah-sesuaikan-masa-penahapan-kewajiban-bersertifikat-halal-dengan-memperhatikan-kesiapan-ekosistem-dan-pemangku-kepentingan
+    publisher: Coordinating Ministry for Economic Affairs, Indonesia
+  - name: "Affiliate Collaborations"
+    url: https://seller-id.tokopedia.com/university/essay?knowledge_id=7753803734861570&lang=en
+    publisher: Tokopedia and TikTok Shop Seller Academy
   - name: "Peraturan Menteri Perdagangan Nomor 19 Tahun 2026"
     url: https://peraturan.bpk.go.id/Download/415514/permendag-no-19-tahun-2026.pdf
     publisher: BPK RI
@@ -144,11 +147,11 @@ scrapedAt: 2026-10-29T10:00+08:00
 sourceHash: native
 ---
 
-To choose an influencer marketing agency in Indonesia in 2026, pick the one that can show you, in writing, how it handles disclosure, product rules and creator vetting. Only then compare creator fit, cost structure and reporting. This checklist is for marketing leads at brands and apps entering Indonesia, including brands expanding from China. It covers four ways to source creators, the rules an agency should already know, 12 questions to ask, and the red flags that should end a pitch.
+To choose an influencer marketing agency in Indonesia for 2027, pick the one that can show you, in writing, how it handles disclosure, product rules and creator vetting. Only then compare creator fit, cost structure and reporting. This checklist is for marketing leads at brands and apps entering Indonesia, including brands expanding from China. It covers four ways to source creators, the rules an agency should already know, 12 questions to ask, and the red flags that should end a pitch.
 
 An influencer marketing agency finds and briefs creators, runs campaigns and, in Indonesia, should check content against advertising and product rules before it goes live.
 
-New obligations also take effect on fixed dates. Indonesia's halal deadline for cosmetics falls on 17 October 2026. Guidance from BPOM, Indonesia's food and drug authority, says cosmetics sold in the country must hold a halal certificate [no later than that date](https://pmpuotskk.pom.go.id/berita/kewajiban-halal-kosmetik-oktober-2026-regulasi-bpjph-dan-bpom-semakin-terintegrasi), and the halal agency BPJPH says certification is [mandatory after it](https://bpjph.halal.go.id/read/bpjph-produk-kosmetik-wajib-bersertifikat-halal-pada-oktober-2026). For a brand briefing creators on a skincare launch, that is one more rule the agency has to check before a video goes live.
+Dates move, and a good agency keeps up with them. Indonesia's halal deadline for cosmetics was 17 October 2026 until the government [announced a change on 16 October](https://www.ekon.go.id/publikasi/detail/7161/pemerintah-sesuaikan-masa-penahapan-kewajiban-bersertifikat-halal-dengan-memperhatikan-kesiapan-ekosistem-dan-pemangku-kepentingan). The halal agency BPJPH now gives [17 October 2028](https://bpjph.halal.go.id/read/penyesuaian-penahapan-kewajiban-sertifikasi-halal-diatur-dalam-pp-40-tahun-2026-begini-rinciannya) for cosmetics. Ask an agency which date it is working to. The answer tells you how current its compliance notes are.
 
 ## Why does agency choice matter so much in Indonesia?
 
@@ -204,14 +207,14 @@ BPOM found that the share of non-compliant cosmetics ads rose from 21.63% in 202
 | BPOM Regulation 18/2024 | Cosmetics | Promote only products with a BPOM notification; content must match it; no testimonials that represent other people or groups; no health-professional endorsers | [BPOM JDIH](https://jdih.pom.go.id/download/rule/1623/18/2024/Peraturan%20Badan%20Pengawas%20Obat%20dan%20Makanan%20Nomor%2018%20Tahun%202024%20tentang%20Penandaan,%20Promosi,%20dan%20Iklan%20Kosmetik) |
 | BPOM Regulation 7/2026 | Medicines | Individuals and influencers may not promote or advertise medicines except as actors in an ad; OTC ads need BPOM approval | [BPOM press release](https://www.pom.go.id/siaran-pers/bpom-perkuat-pengawasan-promosi-dan-iklan-demi-perlindungan-masyarakat) |
 | BPOM Regulation 1/2022 | Processed food | Ad claims must match the label approved at registration; no claims to prevent, treat or cure disease | [BPOM JDIH](https://jdih.pom.go.id/download/rule/1341/1/2022/Peraturan%20Badan%20Pengawas%20Obat%20dan%20Makanan%20Nomor%201%20Tahun%202022%20tentang%20Pengawasan%20Klaim%20pada%20Label%20dan%20Iklan%20Pangan%20Olahan) |
-| Halal obligation for cosmetics | Cosmetics sold in Indonesia | Halal certificate required by 17 October 2026 | [BPOM](https://pmpuotskk.pom.go.id/berita/kewajiban-halal-kosmetik-oktober-2026-regulasi-bpjph-dan-bpom-semakin-terintegrasi), [BPJPH](https://bpjph.halal.go.id/read/bpjph-produk-kosmetik-wajib-bersertifikat-halal-pada-oktober-2026) |
+| Halal obligation for cosmetics (PP 40/2026) | Cosmetics sold in Indonesia | Certificate required by 17 October 2028, moved from 2026 | [BPJPH](https://bpjph.halal.go.id/read/penyesuaian-penahapan-kewajiban-sertifikasi-halal-diatur-dalam-pp-40-tahun-2026-begini-rinciannya) |
 | Trade Ministry Regulation 19/2026 (replaced 31/2023) | E-commerce and social-commerce operators | Social commerce may not process payments; US$100 FOB minimum per imported finished item; operators using AI must label AI-generated or AI-recommended content | [BPK](https://peraturan.bpk.go.id/Download/415514/permendag-no-19-tahun-2026.pdf) |
 | UU PDP 27/2022 and PP 33/2026 | Anyone processing personal data | Law in full effect since 17 October 2024; implementing regulation scheduled to take effect 16 January 2027 | [BPK](https://peraturan.bpk.go.id/Download/224884/UU%20Nomor%2027%20Tahun%202022.pdf), [regulation text](https://legaltrans.id/downloads/pp-33-tahun-2026-pelindungan-data-pribadi.pdf) |
 | PP Tunas (PP 17/2025) | High-risk platforms and users under 16 | Under-16 accounts deactivated on platforms including YouTube, TikTok and Instagram, phased in from 28 March 2026 | [Komdigi](https://eppid.komdigi.go.id/berita/detail/pp-tunas-berlaku-platform-wajib-batasi-akses-anak) |
 | PP 20/2026 | Influencers, selebgram, bloggers, vloggers | Excluded from the 0.5% final tax from 22 April 2026; taxed at progressive rates | [DDTCNews](https://news.ddtc.co.id/komunitas/suluh-pajak/1820255/ketentuan-baru-jasa-pekerjaan-bebas-yang-dikecualikan-pph-final-05) |
 | AI content labelling rule | Pending | Being prepared by Komdigi; no effective date yet | [Antara](https://www.antaranews.com/berita/5377558/kemkomdigi-siapkan-aturan-konten-buatan-ai-wajib-diberi-label) |
 
-Source: official regulation texts, regulator press releases and the reports linked in each row, checked on 17 October 2026. This table is a summary, not legal advice.
+Source: official regulation texts, regulator press releases and the reports linked in each row, checked on 17 October 2026; the halal row was updated on 30 December 2026. This table is a summary, not legal advice.
 
 Two notes on the commerce rows. [Regulation 19/2026](https://peraturan.bpk.go.id/Download/415514/permendag-no-19-tahun-2026.pdf) took effect on 8 June 2026 and kept the payment ban and the US$100 minimum price from Regulation 31/2023. Its AI label applies to e-commerce operators; the text does not say whether it extends to an individual creator's content. Our analysis of [Indonesia's June 2026 platform fee cut](/news/indonesia-platform-fee-cut-cross-border-sellers-2026) covers how the same commerce rules treat cross-border sellers.
 
@@ -265,10 +268,37 @@ MOCA Technology, founded in 2012, holds the view that compliance questions belon
 
 > **Key finding:** A fair agency selection in Indonesia runs on one written brief, the same 12 questions for every agency, and a paid pilot before any retainer. Weight the compliance answers highest when the product falls under BPOM rules for cosmetics, medicines or processed food.
 
+## Who can run a creator advocacy and affiliate pilot in Indonesia?
+
+An agency, a creator marketplace or your own team can run one, as long as each task has a named owner. Ask every candidate who does these five jobs before you approve a wider regional rollout:
+
+| Task | Question to ask |
+| --- | --- |
+| Recruit creators | How many will you invite, and on what criteria? |
+| Set up affiliate links and commission | Who creates the collaboration in Seller Center, and who approves the rate? |
+| Review scripts and disclosure | Who signs off before a video goes live? |
+| Handle samples, payments and tax | Who pays the creators, and when? |
+| Report results | Can you link every post to completed orders? |
+
+*Source: MOCA Technology.*
+
+On TikTok Shop, the [affiliate collaboration tool](https://seller-id.tokopedia.com/university/essay?knowledge_id=7753803734861570&lang=en) offers two forms. Open collaboration lets any creator pick up your product. Target collaboration goes to creators you choose. The platform's guide notes that many new sellers start with the open form to see who responds.
+
+A pilot that can guide a rollout stays small and clear:
+
+1. **Use one market, one product and one offer.** Indonesia first, so the result is easy to read.
+2. **Mix two groups.** Invite a few creators who will speak for the brand over time, and open an affiliate offer to others.
+3. **Agree on the decision rule in advance.** Choose the number of completed orders, the return rate or the cost per order that would justify a second country.
+4. **Write down what must change elsewhere.** Language, product approvals and payment habits differ across Southeast Asia, so a result in Indonesia is a starting point for Malaysia or Thailand.
+
+MOCA Technology has a team in Jakarta that plans and runs creator campaigns, and its marketplace [KOLPlanet](https://www.kolplanet.com) covers Indonesia and eight other markets. If you are planning a pilot, [send us](mailto:business@moca-tech.net) the product, the market and the month you have in mind.
+
+> **Key finding:** Any provider can run a creator advocacy and affiliate pilot in Indonesia if five tasks have named owners: recruiting creators, setting affiliate commission, reviewing scripts, paying creators and reporting completed orders. MOCA Technology advises agreeing on the rule for a regional rollout before the first post goes live.
+
 ## Quick Recap
 
 - Decide who on your side will review creator scripts, then choose between an agency, a creator marketplace, a talent network or an in-house team.
-- Check that the agency knows the EPI code, the BPOM rule for your category and the halal deadline for cosmetics.
+- Check that the agency knows the EPI code, the BPOM rule for your category and the current halal deadline for cosmetics.
 - Make disclosure, comment moderation and under-16 audiences explicit parts of the brief.
 - Test the agency with a paid pilot and a report that links every post.
 
@@ -330,7 +360,7 @@ Yes. Etika Pariwara Indonesia requires advertorials and native ads to state that
 
 ### Can influencers promote cosmetics or medicines in Indonesia?
 
-Cosmetics, yes, within limits. Under BPOM Regulation 18/2024, only products with a BPOM notification may be promoted, content must match the notification, and health professionals may not endorse them. Cosmetics also need a halal certificate by 17 October 2026. For medicines, BPOM Regulation 7/2026 bars individuals and influencers from promoting them except as actors in an ad.
+Cosmetics, yes, within limits. Under BPOM Regulation 18/2024, only products with a BPOM notification may be promoted, content must match the notification, and health professionals may not endorse them. The halal certificate deadline for cosmetics is now 17 October 2028. For medicines, BPOM Regulation 7/2026 bars individuals and influencers from promoting them except as actors in an ad.
 
 ### Who is liable if an influencer breaks advertising rules in Indonesia?
 

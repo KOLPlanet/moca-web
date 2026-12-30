@@ -8,7 +8,7 @@ seoTitle: "Influencer Marketing in Indonesia: Avoid Pitfalls"
 summary: "Influencer marketing drives growth in Indonesia when brands pick creators on audience fit, not follower count: INSG.CO reports that 76% of Indonesian users follow at least one influencer and 68% have bought an item an influencer or KOL recommended. This May 2025 guide covers how to localize content for regions such as Jakarta and Aceh and why nano-influencers earn far higher engagement than macro creators, with 143 million social media user identities in Indonesia in January 2025 per DataReportal."
 description: "How to run influencer marketing in Indonesia: 68% of users have bought on an influencer's tip. Choose creators by fit and localize content."
 publishedAt: 2025-05-08T07:36+00:00
-updatedAt: 2026-11-04T23:55+08:00
+updatedAt: 2026-12-30T20:00+08:00
 author:
   name: MOCA
   type: Organization
@@ -129,6 +129,8 @@ For a wider view of small creators, see [how micro and nano influencers are rede
 > **Key finding:** Nano-influencers deliver the highest engagement in Indonesia. INSG.CO cites a 7.2% engagement rate for creators under 1,000 followers against 1.1% above 100,000, and counts 980,000 of 1.1 million Instagram influencers as nano creators, a deep and affordable pool.
 
 Brands also need partners who understand these nuances. MOCA Technology runs influencer campaigns in Indonesia through its Jakarta team and the KOLPlanet creator marketplace, covering creator selection, local content review and measurement.
+
+If you are comparing partners, our [checklist for choosing an influencer agency in Indonesia](/news/how-to-choose-influencer-marketing-agency-indonesia-2026) gives 12 questions to ask before you sign.
 
 ## Entity Definitions
 

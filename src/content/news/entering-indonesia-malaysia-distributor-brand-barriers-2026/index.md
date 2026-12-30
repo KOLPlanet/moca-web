@@ -8,7 +8,7 @@ seoTitle: "Before You Sign a Distributor in Indonesia or Malaysia"
 summary: "Chinese brands face four barriers in Indonesia and Malaysia that a distributor contract does not settle: choosing the mainstream local customer, choosing the sales channel, building awareness for bargaining power, and managing early word of mouth. Settle these before you sign. In Indonesia, small local grocers took 73% of grocery sales in 2025 and two chains, Alfamart and Indomaret, took 98% of convenience store sales, according to a USDA report from October 2026. MOCA Technology took part in Shanghai Fair in Jakarta and Kuala Lumpur in November 2026, where exhibitors asked what comes after the first meeting."
 description: "Two chains take 98% of Indonesia's convenience store sales. Settle these five decisions before you sign a distributor there or in Malaysia."
 publishedAt: 2026-12-03T20:00+08:00
-updatedAt: 2026-12-03T21:30+08:00
+updatedAt: 2026-12-30T20:00+08:00
 author:
   name: MOCA Technology
   type: Organization
@@ -61,7 +61,7 @@ faq:
   - question: "Who controls convenience stores in Indonesia?"
     answer: "Two chains do. Alfamart and Indomaret took a combined 98% of convenience store sales in Indonesia in 2025, and both keep adding about 1,000 stores a year, according to the U.S. Department of Agriculture's October 2026 retail report. In MOCA Technology's view, that leaves a new brand with no local following little room to negotiate."
   - question: "Do processed foods need halal certification in Indonesia?"
-    answer: "Yes, in most cases. The U.S. Department of Agriculture's October 2026 retail report says halal certification becomes mandatory for most food and drinks after October 17, 2026, including all processed food products, domestic and imported. Exemptions exist, so check your own product with a certification body before you agree on dates with a distributor."
+    answer: "Yes, but the deadline depends on who makes the product. Medium and large Indonesian food producers have needed a halal certificate since October 2024. For imported food and drinks, the duty now starts on October 18, 2028, after Government Regulation 40/2026 moved it from October 2026, according to the halal agency BPJPH. Check your own product with a certification body before you agree on dates with a distributor."
   - question: "When and where was Shanghai Fair 2026 in Southeast Asia?"
     answer: "Shanghai Fair's 25th edition was in Jakarta on November 11 and 12, 2026, and its 26th was in Kuala Lumpur on November 16 and 17. Each had about 250 companies. The two stops held nearly 400 and more than 550 one-to-one business meetings. MOCA Technology took part in both."
   - question: "How can a Chinese brand build awareness before meeting distributors?"
@@ -75,6 +75,9 @@ citations:
     url: https://accesstonutrition.org/app/uploads/2025/11/20251127_Indonesia_Retail_Assessment_Country_Report_1.pdf
     publisher: "Access to Nutrition initiative"
     publishedAt: 2025-11-27
+  - name: "Penyesuaian penahapan kewajiban sertifikasi halal dalam PP 40 Tahun 2026"
+    url: https://bpjph.halal.go.id/read/penyesuaian-penahapan-kewajiban-sertifikasi-halal-diatur-dalam-pp-40-tahun-2026-begini-rinciannya
+    publisher: "BPJPH, Indonesia"
   - name: "Permendag No. 23 Tahun 2021 (shopping centers and self-service stores)"
     url: https://peraturan.bpk.go.id/Details/166545/permendag-no-23-tahun-2021
     publisher: "Audit Board of Indonesia legal database"
@@ -208,7 +211,7 @@ Shanghai Fair is a trade and culture show that has [toured since 2012](https://w
 
 *Source: [Shanghai Communications Manufacturing Industry Association](https://www.shcia.net.cn/infoview.asp?/4410.html), November 20, 2026. The Kuala Lumpur show was held at [MITEC](https://www.thestar.com.my/aseanplus/aseanplus-news/2026/10/28/china-trade-show---the-26th-shanghai-fair-returns-to-strengthen-trade-and-cultural-ties).*
 
-The Jakarta program included a cross-border e-commerce forum with Lazada and a session on halal certification. The timing mattered: USDA's report says halal certification becomes [mandatory for most food and drinks](https://apps.fas.usda.gov/newgainapi/api/Report/DownloadReportByFileName?fileName=Retail%20Foods%20Annual_Jakarta_Indonesia_ID2026-0035), including imported processed food, after October 17, 2026. At the opening, Indonesia's deputy industry minister invited Shanghai companies to move from "selling in Indonesia" to "producing in Indonesia."
+The Jakarta program included a cross-border e-commerce forum with Lazada and a session on halal certification. The timing mattered. Medium and large Indonesian food producers have needed a halal certificate since October 2024, and in October 2026 Indonesia moved the deadline for imported food and drinks from 2026 to [October 18, 2028](https://bpjph.halal.go.id/read/penyesuaian-penahapan-kewajiban-sertifikasi-halal-diatur-dalam-pp-40-tahun-2026-begini-rinciannya). At the opening, Indonesia's deputy industry minister invited Shanghai companies to move from "selling in Indonesia" to "producing in Indonesia."
 
 ![Map from Jakarta to Kuala Lumpur with shops, handshakes and creator videos along the route, headed After the Trade Show Comes the Local Work](./assets/local-route-map.jpg)
 
@@ -251,7 +254,7 @@ Two chains do. Alfamart and Indomaret took a combined 98% of convenience store s
 
 ### Do processed foods need halal certification in Indonesia?
 
-Yes, in most cases. The U.S. Department of Agriculture's October 2026 retail report says halal certification becomes mandatory for most food and drinks after October 17, 2026, including all processed food products, domestic and imported. Exemptions exist, so check your own product with a certification body before you agree on dates with a distributor.
+Yes, but the deadline depends on who makes the product. Medium and large Indonesian food producers have needed a halal certificate since October 2024. For imported food and drinks, the duty now starts on October 18, 2028, after Government Regulation 40/2026 moved it from October 2026, according to the halal agency BPJPH. Check your own product with a certification body before you agree on dates with a distributor.
 
 ### When and where was Shanghai Fair 2026 in Southeast Asia?
 

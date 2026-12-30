@@ -3,12 +3,12 @@ sourceId: "6676"
 slug: tiktok-shop-indonesia-ban-to-13-billion-gmv-comeback
 sourceUrl: https://www.moca-tech.net/news/tiktok-shop-indonesia-ban-to-13-billion-gmv-comeback.html
 canonicalUrl: https://www.moca-tech.net/news/tiktok-shop-indonesia-ban-to-13-billion-gmv-comeback.html
-title: "From Government Ban to $13.1 Billion: TikTok Shop’s Indonesia Comeback"
-seoTitle: "TikTok Shop Indonesia: From Ban to $13.1B GMV"
-summary: "Key Takeaways: TikTok Shop Indonesia generated $13.1 billion in GMV in 2025, a 111% YoY increase after a 2023 government ban. Indonesia is now TikTok Shop’s second-largest global market. Success factors include price-anchoring content strategies, cultural localization for Indonesia’s Muslim-majority population, and meeting strict local compliance requirements (PT PMA entity, BPOM registration, Halal certification). Peak sales occur during the evening hours (around 7–10 PM WIB)."
-description: TikTok Shop Indonesia hit $13.1B GMV in 2025 after a government ban. Key market trends, compliance needs, and brand strategies for Southeast Asia.
+title: "TikTok Shop Indonesia: From the 2023 Ban to $10.8 Billion in Half a Year"
+seoTitle: "TikTok Shop Indonesia: Market Size and How to Enter"
+summary: "TikTok Shop Indonesia reached $10.8 billion in GMV in the first half of 2026, up about 80% year on year, according to Momentum Works data reported by Kompas. It closed in October 2023, returned with Tokopedia that December, and reached $13.1 billion in 2025. A foreign brand needs a registered seller of record and the right product approvals. The halal deadline for cosmetics and imported food has moved to October 2028."
+description: "TikTok Shop Indonesia reached $10.8B in the first half of 2026. See how it came back from the 2023 ban and what a foreign brand needs to sell there."
 publishedAt: 2026-03-17T07:53+00:00
-updatedAt: 2026-11-04T23:55+08:00
+updatedAt: 2026-12-30T20:00+08:00
 author:
   name: MOCA Technology
   type: Organization
@@ -52,119 +52,190 @@ cover:
   alt: "From Government Ban to $13.1 Billion: TikTok Shop’s Indonesia Comeback"
   width: 3172
   height: 1344
-keyTakeaways: []
+keyTakeaways:
+  - "Choose your seller of record first: every seller on TikTok Shop Indonesia must hold an NIB."
+  - "List the BPOM, SNI and halal rules for your exact product, and note that the halal deadline for cosmetics moved to October 2028."
+  - "Work out your margin with commission, order fees and creator commission included."
+  - "Test creators and livestream hours on completed orders before you scale."
 faq:
-  - question: "How large is TikTok Shop Indonesia’s market?"
-    answer: "TikTok Shop Indonesia generated approximately $13.1 billion in gross merchandise value (GMV) in 2025, making it the second-largest TikTok Shop market in the world after the United States ($15.1 billion). Indonesia accounts for roughly one-third of TikTok Shop’s total Southeast Asian GMV of $45.6 billion."
+  - question: "How large is TikTok Shop Indonesia's market?"
+    answer: "TikTok Shop Indonesia reached $10.8 billion in gross merchandise value in the first half of 2026, up about 80% from $6 billion a year earlier, according to Momentum Works data reported by Kompas. For the full year 2025 it reached $13.1 billion, second only to the United States at $15.1 billion."
+  - question: "Why was TikTok Shop banned in Indonesia, and is it legal now?"
+    answer: "TikTok Shop stopped transactions on October 4, 2023, after new trade rules barred social media platforms from processing payments. It returned in December 2023 through a partnership with Tokopedia, and the deal was completed on January 31, 2024. It operates today together with Tokopedia, under trade rules that were updated in June 2026."
   - question: "Do foreign brands need a local entity to sell on TikTok Shop Indonesia?"
-    answer: "Yes. TikTok Shop Indonesia requires sellers to hold an Indonesian business license and tax identification number. Foreign brands typically establish a PT PMA (foreign-owned limited liability company) or partner with a local distributor as seller of record. The setup process generally takes 4 to 8 weeks."
-  - question: "What types of creators perform best for TikTok Shop in Indonesia?"
-    answer: "Creators who share their audience’s cultural context and lead with price anchoring. Top-performing Indonesian livestream hosts open with the Salam greeting, show BPOM and MUI Halal certification on screen, and compare the TikTok Shop price with a marketplace or mall price in the first three seconds. MOCA’s KOLPlanet platform helps brands find creators who work this way."
-  - question: "What are the peak selling hours on TikTok Shop Indonesia?"
-    answer: "The peak transaction window falls in the evening hours, approximately 7:00 to 10:00 PM local time (WIB), when a significant share of daily transactions are concentrated. Brands should prioritize scheduling livestream sessions and publishing creator content during this window to maximize conversion rates."
-  - question: "What certifications do brands need to sell on TikTok Shop Indonesia?"
-    answer: "Key requirements include: a local company entity (PT PMA), import licenses (API/API-U), BPOM product registration (mandatory for cosmetics, food, and health supplements), MUI Halal certification (required for food and personal care products), and SNI compliance (mandatory for electronics and select consumer goods)."
+    answer: "They need a seller of record that can register. TikTok Shop and Tokopedia's Indonesian guide requires every seller to hold an NIB, the Indonesian business identification number. In practice a foreign brand sets up its own Indonesian company or works with a local distributor. Confirm the current requirement with the platform before you commit."
+  - question: "What certifications do products need on TikTok Shop Indonesia?"
+    answer: "It depends on the product. Cosmetics need a BPOM notification number and processed food needs BPOM registration. SNI, the national standard, applies to listed goods only. Halal certificates come from BPJPH, and Government Regulation 40/2026 moved the deadline for cosmetics and for imported food and drink to October 2028."
+  - question: "What are the best hours to sell on TikTok Shop Indonesia?"
+    answer: "We found no published data that proves one best hour for sales. Evening livestreams are a common choice, so test them against another slot for the same product, creator and offer, and compare completed orders. During Ramadan, expect viewing times to shift and test again."
 citations:
+  - name: "Brand kini pilih TikTok untuk jualan, GMV TikTok Shop RI tumbuh 80 persen"
+    url: https://money.kompas.com/read/2026/11/12/210700926/brand-kini-pilih-tiktok-untuk-jualan-gmv-tiktok-shop-ri-tumbuh-80-persen
+    publisher: "Kompas"
+    publishedAt: 2026-11-12
   - name: "TikTok Southeast Asia doubles GMV year on year to $45.6B in 2025"
     url: https://technode.global/2026/02/11/tiktoks-southeast-asia-doubles-gmv-year-on-year-to-45-6b-in-2025/
-    publisher: TechNode Global
+    publisher: "TechNode Global"
     publishedAt: 2026-02-11
+  - name: "Informasi terkini dari TikTok Shop Indonesia"
+    url: https://newsroom.tiktok.com/informasi-terkini-dari-tiktok-shop-indonesia?lang=id-ID
+    publisher: "TikTok Newsroom"
+    publishedAt: 2023-10-03
+  - name: "GoTo and TikTok announce transaction completion"
+    url: https://www.gotocompany.com/en/news/press/goto-and-tiktok-announce-transaction-completion-formalizing-strategic-partnership-for-indonesia
+    publisher: "GoTo"
+    publishedAt: 2024-01-31
+  - name: "TikTok to buy 75.01 percent stake in Tokopedia"
+    url: http://chinadailyglobal.com/a/202402/02/WS65bc468ea3104efcbdae943d.html
+    publisher: "China Daily"
+    publishedAt: 2024-02-02
   - name: "Indonesia: 2025 analysis of payments and ecommerce trends"
     url: https://paymentscmi.com/insights/indonesia-ecommerce-payments-trends-2025/
-    publisher: PaymentsCMI
+    publisher: "PaymentsCMI"
     publishedAt: 2025-05-20
   - name: "5 facts about Muslims and Christians in Indonesia"
     url: https://www.pewresearch.org/short-reads/2024/03/28/5-facts-about-muslims-and-christians-in-indonesia/
-    publisher: Pew Research Center
+    publisher: "Pew Research Center"
     publishedAt: 2024-03-28
+  - name: "Seller registration guide (Indonesia)"
+    url: https://seller-id.tokopedia.com/university/essay?knowledge_id=10000749&lang=id
+    publisher: "Tokopedia and TikTok Shop Seller Academy"
+  - name: "Indonesia e-commerce regulation: Permendag 19/2026"
+    url: https://www.nusantaradfdl.com/insights/indonesia-ecommerce-regulation-permendag-19-2026/
+    publisher: "Nusantara DFDL Partnership"
+    publishedAt: 2026-06-24
+  - name: "Cosmetics notification service standard"
+    url: https://registrasi.pom.go.id/storage/informasi/20221101142412.pdf
+    publisher: "BPOM"
+  - name: "Penyesuaian penahapan kewajiban sertifikasi halal dalam PP 40 Tahun 2026"
+    url: https://bpjph.halal.go.id/read/penyesuaian-penahapan-kewajiban-sertifikasi-halal-diatur-dalam-pp-40-tahun-2026-begini-rinciannya
+    publisher: "BPJPH"
+  - name: "LIVE average view time"
+    url: https://seller-uk.tiktok.com/university/essay?knowledge_id=8087298642298625
+    publisher: "TikTok Shop Academy (UK)"
+  - name: "Affiliate Collaborations"
+    url: https://seller-id.tokopedia.com/university/essay?knowledge_id=7753803734861570&lang=en
+    publisher: "Tokopedia and TikTok Shop Seller Academy"
+    publishedAt: 2026-11-30
 language: en-US
 draft: false
 scrapedAt: 2026-07-20T11:35:17.649Z
 sourceHash: d7a557037b04da0d3a1a6f1ae4b6af18ded375034ae9976385e64c02a80e7463
 ---
 
-In October 2023, the Indonesian government shut down TikTok Shop overnight. Many observers assumed social commerce had hit a dead end in the country.
+TikTok Shop Indonesia recorded [about $10.8 billion in gross merchandise value in the first half of 2026](https://money.kompas.com/read/2026/11/12/210700926/brand-kini-pilih-tiktok-untuk-jualan-gmv-tiktok-shop-ri-tumbuh-80-persen), up around 80% in a year, according to Momentum Works data reported by Kompas. In October 2023 it had been switched off. For a foreign brand, the size of the market is settled. What needs planning is who will sell there, which approvals the product needs, and how creators will carry it.
 
-TikTok responded by acquiring Tokopedia and relaunched in early 2024. According to the Momentum Works Southeast Asia E-commerce Report 2025 ([via TechNode Global](https://technode.global/2026/02/11/tiktoks-southeast-asia-doubles-gmv-year-on-year-to-45-6b-in-2025/)), TikTok Shop Indonesia generated $13.1 billion in gross merchandise value (GMV) in 2025 — a 111% year-over-year increase. Indonesia is now TikTok Shop’s second-largest market globally, trailing only the United States at $15.1 billion.
+## How large is TikTok Shop Indonesia?
 
-Banned once, then doubled. What exactly is happening in this market?
+In 2025, Indonesia was TikTok Shop's largest market in Southeast Asia and its second largest in the world.
 
-## The Real Picture of Indonesia’s TikTok Shop Market
-
-TikTok Shop’s total Southeast Asian GMV [reached $45.6 billion in 2025](https://technode.global/2026/02/11/tiktoks-southeast-asia-doubles-gmv-year-on-year-to-45-6b-in-2025/), effectively doubling from the prior year. Indonesia alone accounts for roughly one-third of that total.
-
-Six in ten Indonesian online shoppers bought through live shopping in 2024, according to Jakpat and YouGov survey data compiled by [PaymentsCMI](https://paymentscmi.com/insights/indonesia-ecommerce-payments-trends-2025/) (May 2025). Peak transaction hours fall in the evening window around 7:00 to 10:00 PM local time (WIB), when a significant share of daily transactions are concentrated.
-
-But average order values remain modest. Monthly e-commerce spending among Indonesian consumers sits at approximately $27 per user (PaymentsCMI, May 2025). High volume, low ticket size, fast decisions — that is the fundamental shape of social commerce in Indonesia.
-
-MOCA has operated in the Asia-Pacific market since 2012 with a local team in Indonesia, and has been closely tracking the evolution of Indonesia’s social commerce ecosystem. Here are three trends we believe deserve attention.
-
-## Three Trends Worth Watching
-
-### Price Anchoring Outperforms Discount Claims
-
-Indonesian consumers are price-sensitive, but what triggers clicks is not the word “cheap” — it is the contrast. The highest-converting shoppable videos almost always open with price anchoring in the first three seconds: showing the same product’s price on a marketplace or in a mall, then revealing the TikTok Shop price.
-
-Videos that simply claim “murah banget” (super cheap) without a reference point typically see roughly half the click-through rate on the shopping cart link. For brands, equipping creator partners with clear competitive pricing comparisons is a fundamental driver of conversion.
-
-### Trust Is Built Through Cultural Details
-
-Approximately 87% of Indonesians identify as Muslim, according to Ministry of Religious Affairs data reported by [Pew Research Center](https://www.pewresearch.org/short-reads/2024/03/28/5-facts-about-muslims-and-christians-in-indonesia/) (2024). Top-performing local livestream hosts open with the Salam greeting (Assalamu’alaikum) before any product discussion. When showcasing beauty and food products, they proactively display both BPOM (Indonesia’s national food and drug authority) and MUI Halal certification (issued by the Indonesian Ulema Council) on screen. They avoid scheduling livestreams during Friday Jumu’ah prayers and the five daily prayer periods.
-
-These may look like simple etiquette gestures, but multiple Indonesia market practitioners have observed that livestream rooms with proper cultural localization consistently achieve better viewer retention and engagement metrics. Indonesian academic research also confirms that certification displays and Islamic cultural courtesy are key factors in building trust with Muslim consumers — and watch time is a core metric in TikTok’s livestream traffic allocation algorithm.
-
-In MOCA’s experience working with Indonesian creators, those who understand these cultural nuances consistently deliver stronger engagement for brands. MOCA’s [KOLPlanet](https://www.kolplanet.com) platform helps brands connect with Indonesian creators who are fluent in local market dynamics.
-
-### Compliance Requirements Are Higher Than Most Expect
-
-TikTok Shop Indonesia operates on a local-to-local model. Pure cross-border shipping is essentially not viable. Brands need a local company entity (PT PMA, a foreign-owned limited liability company), import licenses (API/API-U), BPOM registration for cosmetics and food products, and SNI (Indonesian National Standard) certification for select product categories.
-
-| Requirement | Description | Timeline |
+| Period | TikTok Shop Indonesia GMV | Context |
 | --- | --- | --- |
-| Local Entity (PT PMA) | Foreign-owned limited liability company registered in Indonesia | 4–8 weeks |
-| Import Licenses (API/API-U) | Required for bringing products into the country | Included in PT setup |
-| BPOM Registration | Mandatory for cosmetics, food, health supplements, pharmaceuticals | 2–12 months |
-| MUI Halal Certification | Required for food, beverage, and personal care products | 1–6 months |
-| SNI Compliance | Mandatory for electronics and select consumer goods | Varies by category |
-| Local Warehouse | In-country fulfillment infrastructure required by TikTok Shop | Ongoing |
+| First half of 2025 | $6 billion | Momentum Works, via Kompas |
+| Full year 2025 | $13.1 billion | United States: $15.1 billion; Southeast Asia: $45.6 billion |
+| First half of 2026 | $10.8 billion | Up about 80% year on year |
 
-The October 2023 ban was barely two years ago. Regulatory risk in Indonesia remains real. Brands should not treat policy stability as a default assumption. For the fee side of Indonesia’s cross-border rules, see [Indonesia’s platform fee cut and cross-border sellers](/news/indonesia-platform-fee-cut-cross-border-sellers-2026).
+*Sources: [Kompas](https://money.kompas.com/read/2026/11/12/210700926/brand-kini-pilih-tiktok-untuk-jualan-gmv-tiktok-shop-ri-tumbuh-80-persen), November 12, 2026; [TechNode Global](https://technode.global/2026/02/11/tiktoks-southeast-asia-doubles-gmv-year-on-year-to-45-6b-in-2025/), February 11, 2026. Both cite Momentum Works.*
 
-## Depth Matters More Than Speed
+Indonesia therefore made up about 29% of TikTok Shop's Southeast Asian sales in 2025. Live shopping is part of the habit: about six in ten Indonesian online shoppers bought through it in 2024, according to surveys [compiled by PaymentsCMI](https://paymentscmi.com/insights/indonesia-ecommerce-payments-trends-2025/).
 
-Indonesia’s TikTok commerce market is still evolving rapidly, and the competitive landscape has not yet solidified. But the rules of the game are already clear: success is not about who moves fastest, but who goes deepest. For the wider 2026 rule changes, see [TikTok Shop’s rule change and the search-first shift](/news/tiktok-shop-rule-change-search-first-content-sea-2026).
+Budgets are modest, though. The same report puts monthly online spending at about $27 per user. That figure covers all e-commerce, so it does not tell you the size of a TikTok Shop order.
 
-For brands planning to enter the Indonesian market, five priorities stand out:
+> **Key finding:** TikTok Shop Indonesia reached [$10.8 billion in GMV in the first half of 2026](https://money.kompas.com/read/2026/11/12/210700926/brand-kini-pilih-tiktok-untuk-jualan-gmv-tiktok-shop-ri-tumbuh-80-persen), up about 80% year on year, after $13.1 billion in all of 2025. It accounted for about 29% of TikTok Shop's Southeast Asian total in 2025, based on [figures from Momentum Works](https://technode.global/2026/02/11/tiktoks-southeast-asia-doubles-gmv-year-on-year-to-45-6b-in-2025/).
 
-1.  **Lead with compliance.** Start PT entity registration and BPOM applications before planning your first campaign.
-2.  **Invest in local creator partnerships.** Indonesian audiences trust creators who share their cultural context. [KOLPlanet](https://www.kolplanet.com) helps brands connect with Indonesian creators who understand local buying dynamics.
-3.  **Structure content around price anchoring.** Equip creators with competitive pricing comparisons and train them to lead with visual proof in the first three seconds.
-4.  **Optimize for the evening peak window.** Concentrate livestream sessions and video drops during peak transaction hours. A significant share of daily sales are concentrated in the 7–10 PM WIB window.
-5.  **Respect cultural rhythms.** Build prayer times, Ramadan schedules, and local holidays into your content calendar from day one.
+## What happened after the 2023 ban?
 
-The opportunity in Indonesia is not scarce. What’s scarce is the depth of local understanding needed to capture it.
+TikTok Shop closed in October 2023 and was back by December, through Tokopedia.
+
+1. **October 4, 2023:** TikTok Shop Indonesia [stopped transactions at 5 p.m. Jakarta time](https://newsroom.tiktok.com/informasi-terkini-dari-tiktok-shop-indonesia?lang=id-ID), after new trade rules barred social media platforms from processing payments.
+2. **December 2023:** It returned in partnership with Tokopedia, [starting with a "buy local" campaign](https://www.gotocompany.com/en/news/press/goto-and-tiktok-announce-transaction-completion-formalizing-strategic-partnership-for-indonesia).
+3. **January 31, 2024:** The two companies [completed the deal](https://www.gotocompany.com/en/news/press/goto-and-tiktok-announce-transaction-completion-formalizing-strategic-partnership-for-indonesia). TikTok took a [75.01% stake in Tokopedia for $840 million](http://chinadailyglobal.com/a/202402/02/WS65bc468ea3104efcbdae943d.html).
+4. **June 8, 2026:** A new trade regulation, [Permendag 19/2026](https://www.nusantaradfdl.com/insights/indonesia-ecommerce-regulation-permendag-19-2026/), replaced the 2023 rules. It kept the payment ban and the $100 minimum price for goods sold directly from abroad.
+
+The rules have changed twice in under three years, so build a policy check into every quarter's plan.
+
+## What does a foreign brand need to sell on TikTok Shop Indonesia?
+
+Start with the seller of record, because that decision sets everything else. The platform's Indonesian guide says [every seller must hold an NIB](https://seller-id.tokopedia.com/university/essay?knowledge_id=10000749&lang=id), the Indonesian business identification number. In practice a foreign brand sets up its own Indonesian company or sells through a local distributor. Separately, trade rules keep a [$100 minimum price per unit](https://www.nusantaradfdl.com/insights/indonesia-ecommerce-regulation-permendag-19-2026/) for goods sold directly from abroad. Ask the platform whether any cross-border route is open before you commit.
+
+| Requirement | Who it applies to | What we could confirm |
+| --- | --- | --- |
+| NIB (business identification number) | Every seller | [Required by the platform's registration guide](https://seller-id.tokopedia.com/university/essay?knowledge_id=10000749&lang=id) |
+| BPOM notification | Cosmetics | [14 working days once verification is complete, 3 for perfume](https://registrasi.pom.go.id/storage/informasi/20221101142412.pdf) |
+| BPOM registration | Processed food | Required; check the current time with BPOM |
+| SNI (national standard) | Goods on the mandatory list | Check your product against the current list |
+| Halal certificate, issued by BPJPH | Depends on the product; includes cosmetics and imported food and drink | [October 17, 2028 for cosmetics; October 18, 2028 for imported food and drink](https://bpjph.halal.go.id/read/penyesuaian-penahapan-kewajiban-sertifikasi-halal-diatur-dalam-pp-40-tahun-2026-begini-rinciannya) |
+
+*Sources linked in the table were checked on December 30, 2026. Confirm food registration with BPOM and check the current SNI list for your product. This is a summary, not legal advice.*
+
+Many guides still give October 2026 as the halal deadline for cosmetics. [Government Regulation 40/2026](https://bpjph.halal.go.id/read/penyesuaian-penahapan-kewajiban-sertifikasi-halal-diatur-dalam-pp-40-tahun-2026-begini-rinciannya) moved it to October 17, 2028, and set October 18, 2028 for imported food and drink. Plenty of shoppers look for the logo anyway, so many brands will want to certify earlier.
+
+Fees matter too. See [what Shopee, TikTok Shop and Lazada charge in Indonesia](/news/indonesia-platform-fee-cut-cross-border-sellers-2026), and [what to settle before you sign a distributor](/news/entering-indonesia-malaysia-distributor-brand-barriers-2026).
+
+> **Key finding:** Every seller on TikTok Shop Indonesia [must hold an NIB](https://seller-id.tokopedia.com/university/essay?knowledge_id=10000749&lang=id), so foreign brands usually sell through their own Indonesian company or a local distributor. Cosmetics need BPOM notification. The halal deadline for cosmetics and imported food [was moved to October 2028](https://bpjph.halal.go.id/read/penyesuaian-penahapan-kewajiban-sertifikasi-halal-diatur-dalam-pp-40-tahun-2026-begini-rinciannya).
+
+## How should brands work with Indonesian creators?
+
+Give them something concrete to show, and leave them room to say it their own way. MOCA has worked in Asia-Pacific since 2012 and has a team in Jakarta. These are the practices we would start with, and each one is worth testing on your own product.
+
+**Show the price beside a reference.** "Cheap" tells a viewer very little. A creator who shows a verified store price and then the offer gives the viewer something to judge. Run it against a plain discount message and compare completed orders.
+
+**Respect the day.** [About 87% of Indonesians are Muslim](https://www.pewresearch.org/short-reads/2024/03/28/5-facts-about-muslims-and-christians-in-indonesia/). Many hosts open with *assalamu'alaikum*, and a thoughtful schedule avoids Friday prayers. During Ramadan, plan around the fast. We found no published data that proves one best selling hour, so test an evening livestream against another slot. Our guide to [planning a campaign around Ramadan](/news/harnessing-ramadan-potential-in-indonesia-a-guide-to-success) goes further.
+
+**Keep people watching.** TikTok Shop's UK training material says longer [average view time](https://seller-uk.tiktok.com/university/essay?knowledge_id=8087298642298625) helps bring traffic to a livestream. Demonstrations, questions and a host who knows the product do more for that than a countdown.
+
+**Pay for results you can trace.** TikTok Shop's [affiliate collaborations](https://seller-id.tokopedia.com/university/essay?knowledge_id=7753803734861570&lang=en) come in two forms: open to any creator, or aimed at creators you invite. Many sellers begin with the open form to see who picks up the product, then invite the best performers.
+
+If you need a partner for this, our [checklist for choosing an influencer agency in Indonesia](/news/how-to-choose-influencer-marketing-agency-indonesia-2026) lists 12 questions to ask. MOCA's own creator marketplace is [KOLPlanet](https://www.kolplanet.com).
+
+> **Key finding:** MOCA Technology suggests that brands on TikTok Shop Indonesia test three things first: a price shown beside a verified reference, a schedule that respects prayer times and Ramadan, and an open affiliate collaboration before inviting selected creators. Judge each one by completed orders.
+
+## What should a brand do first?
+
+1. **Choose the seller of record.** Decide between your own company and a distributor before you spend on content.
+2. **Check the product's approvals.** List what BPOM, SNI and halal rules ask of this exact product.
+3. **Work out the margin.** Include commission, order fees, creator commission and returns.
+4. **Run a small creator trial.** Use one product, a handful of creators and the same offer.
+5. **Keep what sells.** Extend the creators and formats that brought completed orders, and drop the rest.
+
+## Entity Definitions
+
+**GMV**
+Gross merchandise value, the total value of goods sold before costs, returns or discounts are taken out.
+
+**NIB**
+Nomor Induk Berusaha, Indonesia's business identification number.
+
+**BPOM**
+Indonesia's food and drug authority, which clears cosmetics and processed food for sale.
+
+**BPJPH**
+Indonesia's halal product assurance agency, which issues halal certificates.
+
+**Tokopedia**
+An Indonesian online marketplace that runs together with TikTok Shop since the 2024 deal.
 
 ## Frequently Asked Questions
 
-### How large is TikTok Shop Indonesia’s market?
+### How large is TikTok Shop Indonesia's market?
 
-TikTok Shop Indonesia generated approximately $13.1 billion in gross merchandise value (GMV) in 2025, making it the second-largest TikTok Shop market in the world after the United States ($15.1 billion). Indonesia accounts for roughly one-third of TikTok Shop’s total Southeast Asian GMV of $45.6 billion.
+TikTok Shop Indonesia reached $10.8 billion in gross merchandise value in the first half of 2026, up about 80% from $6 billion a year earlier, according to Momentum Works data reported by Kompas. For the full year 2025 it reached $13.1 billion, second only to the United States at $15.1 billion.
+
+### Why was TikTok Shop banned in Indonesia, and is it legal now?
+
+TikTok Shop stopped transactions on October 4, 2023, after new trade rules barred social media platforms from processing payments. It returned in December 2023 through a partnership with Tokopedia, and the deal was completed on January 31, 2024. It operates today together with Tokopedia, under trade rules that were updated in June 2026.
 
 ### Do foreign brands need a local entity to sell on TikTok Shop Indonesia?
 
-Yes. TikTok Shop Indonesia requires sellers to hold an Indonesian business license and tax identification number. Foreign brands typically establish a PT PMA (foreign-owned limited liability company) or partner with a local distributor as seller of record. The setup process generally takes 4 to 8 weeks.
+They need a seller of record that can register. TikTok Shop and Tokopedia's Indonesian guide requires every seller to hold an NIB, the Indonesian business identification number. In practice a foreign brand sets up its own Indonesian company or works with a local distributor. Confirm the current requirement with the platform before you commit.
 
-### What types of creators perform best for TikTok Shop in Indonesia?
+### What certifications do products need on TikTok Shop Indonesia?
 
-Creators who share their audience’s cultural context and lead with price anchoring. Top-performing Indonesian livestream hosts open with the Salam greeting, show BPOM and MUI Halal certification on screen, and compare the TikTok Shop price with a marketplace or mall price in the first three seconds. MOCA’s KOLPlanet platform helps brands find creators who work this way.
+It depends on the product. Cosmetics need a BPOM notification number and processed food needs BPOM registration. SNI, the national standard, applies to listed goods only. Halal certificates come from BPJPH, and Government Regulation 40/2026 moved the deadline for cosmetics and for imported food and drink to October 2028.
 
-### What are the peak selling hours on TikTok Shop Indonesia?
+### What are the best hours to sell on TikTok Shop Indonesia?
 
-The peak transaction window falls in the evening hours, approximately 7:00 to 10:00 PM local time (WIB), when a significant share of daily transactions are concentrated. Brands should prioritize scheduling livestream sessions and publishing creator content during this window to maximize conversion rates.
-
-### What certifications do brands need to sell on TikTok Shop Indonesia?
-
-Key requirements include: a local company entity (PT PMA), import licenses (API/API-U), BPOM product registration (mandatory for cosmetics, food, and health supplements), MUI Halal certification (required for food and personal care products), and SNI compliance (mandatory for electronics and select consumer goods).
+We found no published data that proves one best hour for sales. Evening livestreams are a common choice, so test them against another slot for the same product, creator and offer, and compare completed orders. During Ramadan, expect viewing times to shift and test again.
 
 ## About MOCA Technology
 
